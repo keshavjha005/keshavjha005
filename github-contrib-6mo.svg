@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Segoe UI,Ubuntu,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00FF41" stop-opacity=".42"/><stop offset="100%" stop-color="#00FF41" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="298" rx="6" fill="#0D1117" stroke="#00FF41" stroke-width="1.5"/>
+<text x="500.0" y="27" fill="#00FF41" font-size="16" font-weight="700" text-anchor="middle">Contribution Graph</text>
+<text x="500.0" y="45" fill="#8B949E" font-size="11" text-anchor="middle">2026 Year to Date &#183; weekly &#183; Jan 2026 &#8594; Dec 2026</text>
+<line x1="60" y1="252.0" x2="974" y2="252.0" stroke="#00FF41" stroke-opacity=".12" stroke-dasharray="3 3"/>
+<text x="50" y="256.0" fill="#00FF41" font-size="11" text-anchor="end">0</text>
+<line x1="60" y1="203.5" x2="974" y2="203.5" stroke="#00FF41" stroke-opacity=".12" stroke-dasharray="3 3"/>
+<text x="50" y="207.5" fill="#00FF41" font-size="11" text-anchor="end">125</text>
+<line x1="60" y1="155.0" x2="974" y2="155.0" stroke="#00FF41" stroke-opacity=".12" stroke-dasharray="3 3"/>
+<text x="50" y="159.0" fill="#00FF41" font-size="11" text-anchor="end">250</text>
+<line x1="60" y1="106.5" x2="974" y2="106.5" stroke="#00FF41" stroke-opacity=".12" stroke-dasharray="3 3"/>
+<text x="50" y="110.5" fill="#00FF41" font-size="11" text-anchor="end">375</text>
+<line x1="60" y1="58.0" x2="974" y2="58.0" stroke="#00FF41" stroke-opacity=".12" stroke-dasharray="3 3"/>
+<text x="50" y="62.0" fill="#00FF41" font-size="11" text-anchor="end">500</text>
+<text x="64.0" y="273" fill="#00FF41" font-size="12" font-weight="600">Jan</text>
+<line x1="153.3" y1="58" x2="153.3" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="157.3" y="273" fill="#00FF41" font-size="12" font-weight="600">Feb</text>
+<line x1="227.9" y1="58" x2="227.9" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="231.9" y="273" fill="#00FF41" font-size="12" font-weight="600">Mar</text>
+<line x1="302.5" y1="58" x2="302.5" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="306.5" y="273" fill="#00FF41" font-size="12" font-weight="600">Apr</text>
+<line x1="395.8" y1="58" x2="395.8" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="399.8" y="273" fill="#00FF41" font-size="12" font-weight="600">May</text>
+<line x1="470.4" y1="58" x2="470.4" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="474.4" y="273" fill="#00FF41" font-size="12" font-weight="600">Jun</text>
+<line x1="545.0" y1="58" x2="545.0" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="549.0" y="273" fill="#00FF41" font-size="12" font-weight="600">Jul</text>
+<line x1="638.2" y1="58" x2="638.2" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="642.2" y="273" fill="#00FF41" font-size="12" font-weight="600">Aug</text>
+<line x1="712.9" y1="58" x2="712.9" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="716.9" y="273" fill="#00FF41" font-size="12" font-weight="600">Sep</text>
+<line x1="787.5" y1="58" x2="787.5" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="791.5" y="273" fill="#00FF41" font-size="12" font-weight="600">Oct</text>
+<line x1="880.7" y1="58" x2="880.7" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="884.7" y="273" fill="#00FF41" font-size="12" font-weight="600">Nov</text>
+<line x1="955.3" y1="58" x2="955.3" y2="252" stroke="#00FF41" stroke-opacity=".18"/>
+<text x="959.3" y="273" fill="#00FF41" font-size="12" font-weight="600">Dec</text>
+<polygon points="60,252 60.0,248.5 78.7,247.7 97.3,242.3 116.0,232.6 134.6,247.3 153.3,218.2 171.9,190.3 190.6,220.2 209.2,222.1 227.9,201.2 246.5,196.9 265.2,227.2 283.8,74.3 302.5,176.3 321.1,229.1 339.8,210.5 358.4,194.6 377.1,205.1 395.8,195.4 414.4,131.3 433.1,216.7 451.7,230.3 470.4,147.2 489.0,212.4 507.7,216.3 526.3,215.9 545.0,191.9 563.6,231.0 582.3,230.7 600.9,161.2 619.6,194.2 638.2,200.4 656.9,128.6 675.6,188.0 694.2,168.2 712.9,138.7 731.5,212.0 750.2,169.0 768.8,158.1 787.5,195.0 806.1,184.1 824.8,207.0 843.4,188.4 862.1,221.7 880.7,239.2 899.4,219.4 918.0,180.2 936.7,189.1 955.3,154.6 974.0,168.2 974,252" fill="url(#g)"/>
+<polyline points="60.0,248.5 78.7,247.7 97.3,242.3 116.0,232.6 134.6,247.3 153.3,218.2 171.9,190.3 190.6,220.2 209.2,222.1 227.9,201.2 246.5,196.9 265.2,227.2 283.8,74.3 302.5,176.3 321.1,229.1 339.8,210.5 358.4,194.6 377.1,205.1 395.8,195.4 414.4,131.3 433.1,216.7 451.7,230.3 470.4,147.2 489.0,212.4 507.7,216.3 526.3,215.9 545.0,191.9 563.6,231.0 582.3,230.7 600.9,161.2 619.6,194.2 638.2,200.4 656.9,128.6 675.6,188.0 694.2,168.2 712.9,138.7 731.5,212.0 750.2,169.0 768.8,158.1 787.5,195.0 806.1,184.1 824.8,207.0 843.4,188.4 862.1,221.7 880.7,239.2 899.4,219.4 918.0,180.2 936.7,189.1 955.3,154.6 974.0,168.2" fill="none" stroke="#00FF41" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="60.0" cy="248.5" r="3" fill="#FFFFFF"/>
+<circle cx="78.7" cy="247.7" r="3" fill="#FFFFFF"/>
+<circle cx="97.3" cy="242.3" r="3" fill="#FFFFFF"/>
+<circle cx="116.0" cy="232.6" r="3" fill="#FFFFFF"/>
+<circle cx="134.6" cy="247.3" r="3" fill="#FFFFFF"/>
+<circle cx="153.3" cy="218.2" r="3" fill="#FFFFFF"/>
+<circle cx="171.9" cy="190.3" r="3" fill="#FFFFFF"/>
+<circle cx="190.6" cy="220.2" r="3" fill="#FFFFFF"/>
+<circle cx="209.2" cy="222.1" r="3" fill="#FFFFFF"/>
+<circle cx="227.9" cy="201.2" r="3" fill="#FFFFFF"/>
+<circle cx="246.5" cy="196.9" r="3" fill="#FFFFFF"/>
+<circle cx="265.2" cy="227.2" r="3" fill="#FFFFFF"/>
+<circle cx="283.8" cy="74.3" r="3" fill="#FFFFFF"/>
+<circle cx="302.5" cy="176.3" r="3" fill="#FFFFFF"/>
+<circle cx="321.1" cy="229.1" r="3" fill="#FFFFFF"/>
+<circle cx="339.8" cy="210.5" r="3" fill="#FFFFFF"/>
+<circle cx="358.4" cy="194.6" r="3" fill="#FFFFFF"/>
+<circle cx="377.1" cy="205.1" r="3" fill="#FFFFFF"/>
+<circle cx="395.8" cy="195.4" r="3" fill="#FFFFFF"/>
+<circle cx="414.4" cy="131.3" r="3" fill="#FFFFFF"/>
+<circle cx="433.1" cy="216.7" r="3" fill="#FFFFFF"/>
+<circle cx="451.7" cy="230.3" r="3" fill="#FFFFFF"/>
+<circle cx="470.4" cy="147.2" r="3" fill="#FFFFFF"/>
+<circle cx="489.0" cy="212.4" r="3" fill="#FFFFFF"/>
+<circle cx="507.7" cy="216.3" r="3" fill="#FFFFFF"/>
+<circle cx="526.3" cy="215.9" r="3" fill="#FFFFFF"/>
+<circle cx="545.0" cy="191.9" r="3" fill="#FFFFFF"/>
+<circle cx="563.6" cy="231.0" r="3" fill="#FFFFFF"/>
+<circle cx="582.3" cy="230.7" r="3" fill="#FFFFFF"/>
+<circle cx="600.9" cy="161.2" r="3" fill="#FFFFFF"/>
+<circle cx="619.6" cy="194.2" r="3" fill="#FFFFFF"/>
+<circle cx="638.2" cy="200.4" r="3" fill="#FFFFFF"/>
+<circle cx="656.9" cy="128.6" r="3" fill="#FFFFFF"/>
+<circle cx="675.6" cy="188.0" r="3" fill="#FFFFFF"/>
+<circle cx="694.2" cy="168.2" r="3" fill="#FFFFFF"/>
+<circle cx="712.9" cy="138.7" r="3" fill="#FFFFFF"/>
+<circle cx="731.5" cy="212.0" r="3" fill="#FFFFFF"/>
+<circle cx="750.2" cy="169.0" r="3" fill="#FFFFFF"/>
+<circle cx="768.8" cy="158.1" r="3" fill="#FFFFFF"/>
+<circle cx="787.5" cy="195.0" r="3" fill="#FFFFFF"/>
+<circle cx="806.1" cy="184.1" r="3" fill="#FFFFFF"/>
+<circle cx="824.8" cy="207.0" r="3" fill="#FFFFFF"/>
+<circle cx="843.4" cy="188.4" r="3" fill="#FFFFFF"/>
+<circle cx="862.1" cy="221.7" r="3" fill="#FFFFFF"/>
+<circle cx="880.7" cy="239.2" r="3" fill="#FFFFFF"/>
+<circle cx="899.4" cy="219.4" r="3" fill="#FFFFFF"/>
+<circle cx="918.0" cy="180.2" r="3" fill="#FFFFFF"/>
+<circle cx="936.7" cy="189.1" r="3" fill="#FFFFFF"/>
+<circle cx="955.3" cy="154.6" r="3" fill="#FFFFFF"/>
+<circle cx="974.0" cy="168.2" r="3" fill="#FFFFFF"/>
+<text x="283.8" y="63.3" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">458</text>
+<text x="60" y="287" fill="#8B949E" font-size="11">Weekly contributions</text>
+<text x="974" y="287" fill="#00FF41" font-size="11" font-weight="600" text-anchor="end">7039 contributions in 2026</text>
+</svg>
