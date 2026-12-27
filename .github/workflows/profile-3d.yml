@@ -1,5 +1,4 @@
 name: GitHub-Profile-3D-Contrib
-
 on:
   schedule:
     - cron: "15 18 * * *"
@@ -13,11 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           USERNAME: keshavjha005
-
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit & push
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
