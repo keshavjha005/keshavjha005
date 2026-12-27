@@ -23,35 +23,39 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-<img align="right" width="340" src="https://user-images.githubusercontent.com/112645121/213100923-5b225bd3-b2eb-4e9f-b486-a5f2e7ea1ae9.png" alt="coding" />
-
 ### <samp>$ cat about-me.txt</samp>
 
-> Full-Stack Developer from India — building AI-powered products & clean, scalable backends.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=800&color=00FF41&center=true&vCenter=true&width=820&height=32&lines=Full-Stack+Developer+from+India;Building+AI-powered+products+%2B+scalable+backends;Break+it.+Fix+it.+Ship+it.+Repeat." alt="about" />
+</div>
 
-<br clear="right" />
+<table>
+<tr>
+<td width="60%" valign="top">
 
 ```js
 const keshav = {
-  location  : "India 🇮🇳",
-  role      : "Full-Stack Developer",
-  obsession : "Clean architecture + AI automation",
-
-  stack: {
-    frontend : ["React", "Next.js", "Redux", "TailwindCSS"],
-    backend  : ["Node.js", "Express", "Django"],
-    database : ["MongoDB", "PostgreSQL", "MySQL"],
-    cloud    : ["AWS", "GCP", "Vercel", "CI/CD"],
-    ai       : ["OpenAI API", "LangChain", "n8n", "Prompt Eng."],
+  location : "India 🇮🇳",
+  role     : "Full-Stack Developer",
+  focus    : "Clean architecture + AI automation",
+  stack    : {
+    front : ["React", "Next.js", "Tailwind"],
+    back  : ["Node", "Express", "Django"],
+    data  : ["MongoDB", "PostgreSQL", "MySQL"],
+    cloud : ["AWS", "GCP", "Vercel"],
+    ai    : ["OpenAI", "LangChain", "n8n"],
   },
-
-  building : "AI-powered products & workflow automations",
-  learning : "System Design · LLM Agents · Scalable Backends",
-  openTo   : ["Collaboration", "Freelance", "Open Source"],
-
-  motto    : () => "Break it. Fix it. Ship it. Repeat.",
+  openTo   : ["Collab", "Freelance", "Open Source"],
+  motto    : () => "Break it. Fix it. Ship it.",
 };
 ```
+
+</td>
+<td width="40%" valign="top" align="center">
+  <img src="https://user-images.githubusercontent.com/112645121/213100923-5b225bd3-b2eb-4e9f-b486-a5f2e7ea1ae9.png" width="100%" alt="coding" />
+</td>
+</tr>
+</table>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
@@ -66,7 +70,7 @@ const keshav = {
 #### 🧊 3D Contribution Skyline
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="98%" alt="3D contribution graph" />
+  <img src="./profile-3d-contrib/profile-gitblock.svg" width="98%" alt="3D contribution graph" />
 </div>
 
 #### 📅 Contribution Graph
