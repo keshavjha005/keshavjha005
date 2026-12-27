@@ -2,8 +2,8 @@ name: GitHub-Profile-3D-Contrib
 
 on:
   schedule:
-    - cron: "15 18 * * *"   # roz ek baar
-  workflow_dispatch:         # manually bhi chala sakte ho
+    - cron: "15 18 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
