@@ -70,8 +70,7 @@ const keshav = {
 #### 🧊 3D Contribution Skyline
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-gitblock.svg" width="98%" alt="3D contribution graph" />
-</div>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="98%" alt="3D contribution graph" /></div>
 
 #### 📅 Contribution Graph
 
