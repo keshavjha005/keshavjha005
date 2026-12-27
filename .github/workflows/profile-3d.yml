@@ -21,3 +21,4 @@ jobs:
         with:
           commit_message: "chore: update 3D contribution graph"
           file_pattern: "profile-3d-contrib/*"
+
