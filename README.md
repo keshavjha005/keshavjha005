@@ -32,13 +32,7 @@ const keshav = {
   role:      "Full-Stack Developer",
   obsession: "Clean architecture + AI automation",
 
-  stack: {
-    frontend: ["React", "Next.js", "Redux", "TailwindCSS"],
-    backend:  ["Node.js", "Express", "Django"],
-    database: ["MongoDB", "PostgreSQL", "MySQL"],
-    cloud:    ["AWS", "GCP", "Vercel", "CI/CD"],
-    ai:       ["OpenAI API", "LangChain", "n8n", "Prompt Eng."]
-  },
+    stack: { frontend: ["React", "Next.js", "Redux", "TailwindCSS"], backend:  ["Node.js", "Express", "Django"], database: ["MongoDB", "PostgreSQL", "MySQL"], cloud:    ["AWS", "GCP", "Vercel", "CI/CD"], ai:       ["OpenAI API", "LangChain", "n8n", "Prompt Eng."] },
 
   currentlyBuilding: "AI-powered products & workflow automations",
   currentlyLearning: "System Design · LLM Agents · Scalable Backends",
