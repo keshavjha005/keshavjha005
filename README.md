@@ -39,13 +39,14 @@ const keshav = {
   role     : "Full-Stack Developer",
   focus    : "Clean architecture + AI automation",
   stack    : {
-    front : ["React", "Next.js", "Tailwind"],
-    back  : ["Node", "Express", "Django"],
-    data  : ["MongoDB", "PostgreSQL", "MySQL"],
-    cloud : ["AWS", "GCP", "Vercel"],
-    ai    : ["OpenAI", "LangChain", "n8n"],
+    frontend : ["React", "Next.js", "Tailwind"],
+    backend  : ["Python", "Node", "Express", "FastAPI", "Django"],
+    database : ["MongoDB", "PostgreSQL", "MySQL", "Kafka"],
+    cloud    : ["AWS", "GCP", "EC2", "Nginx"],
+    ai       : ["OpenAI", "LangChain", "n8n"],
   },
-  openTo   : ["Collab", "Freelance", "Open Source"],
+  learning : "System Design · LLM Agents",
+  openTo   : ["Collab", "Open Source"],
   motto    : () => "Break it. Fix it. Ship it.",
 };
 ```
