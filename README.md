@@ -24,29 +24,44 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 $ cat about-me.txt
+<img align="right" width="340" src="https://user-images.githubusercontent.com/112645121/213100923-5b225bd3-b2eb-4e9f-b486-a5f2e7ea1ae9.png" alt="coding" />
 
-<img align="right" width="380" src="https://user-images.githubusercontent.com/112645121/213100923-5b225bd3-b2eb-4e9f-b486-a5f2e7ea1ae9.png" alt="coding" />
+### <samp>$ cat about-me.txt</samp>
+
+> Full-Stack Developer from India — building AI-powered products & clean, scalable backends.
+
+<br clear="right" />
 
 const keshav = {
-  location:  "India 🇮🇳",
-  role:      "Full-Stack Developer",
-  obsession: "Clean architecture + AI automation",
+  location  : "India 🇮🇳",
+  role      : "Full-Stack Developer",
+  obsession : "Clean architecture + AI automation",
 
-    stack: { frontend: ["React", "Next.js", "Redux", "TailwindCSS"], backend:  ["Node.js", "Express", "Django"], database: ["MongoDB", "PostgreSQL", "MySQL"], cloud:    ["AWS", "GCP", "Vercel", "CI/CD"], ai:       ["OpenAI API", "LangChain", "n8n", "Prompt Eng."] },
+  stack: {
+    frontend : ["React", "Next.js", "Redux", "TailwindCSS"],
+    backend  : ["Node.js", "Express", "Django"],
+    database : ["MongoDB", "PostgreSQL", "MySQL"],
+    cloud    : ["AWS", "GCP", "Vercel", "CI/CD"],
+    ai       : ["OpenAI API", "LangChain", "n8n", "Prompt Eng."],
+  },
 
-  currentlyBuilding: "AI-powered products & workflow automations",
-  currentlyLearning: "System Design · LLM Agents · Scalable Backends",
-  openTo:            ["Collaboration", "Freelance", "Open Source"],
+  building : "AI-powered products & workflow automations",
+  learning : "System Design · LLM Agents · Scalable Backends",
+  openTo   : ["Collaboration", "Freelance", "Open Source"],
 
-  motto: () => "Break it. Fix it. Ship it. Repeat."
+  motto    : () => "Break it. Fix it. Ship it. Repeat.",
 };
+```
 
+```text
 ┌──(keshav㉿github)-[~]
 └─$ sudo ./launch.sh --mode=build --coffee=∞
-[✔] Frontend  ......... online
-[✔] Backend   ......... online
-[✔] AI Agents ......... online
-[✔] Bugs      ......... "features", actually
+
+ [✔] Frontend    ··········  online
+ [✔] Backend     ··········  online
+ [✔] AI Agents   ··········  online
+ [✔] Bugs        ··········  "features", actually
+
 
 <br clear="right" />
 
